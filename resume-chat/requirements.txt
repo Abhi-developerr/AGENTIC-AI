@@ -1,0 +1,5 @@
+langgraph>=1.1
+langgraph-checkpoint-sqlite
+langchain-google-genai
+streamlit
+python-dotenv
